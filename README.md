@@ -2,7 +2,7 @@
 <div align="center">
 
   <img
-    src="avenora-figma-design.png"
+    src="avenora-website-preview.png"
     alt="Avenora District Website Preview"
     width="100%"
   />
