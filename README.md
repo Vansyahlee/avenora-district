@@ -4,11 +4,7 @@
 
 <div align="center">
 
-<img
-    src="avenora-website-preview.png"
-    alt="Avenora District Website Preview"
-    width="100%"
-  />
+
 
   # AVENORA DISTRICT
 
