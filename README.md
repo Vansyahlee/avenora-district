@@ -1,11 +1,14 @@
-# avenora-district — Private Project
+<img width="960" height="540" alt="image" src="https://github.com/user-attachments/assets/5682bc3e-a519-4a3c-97f5-03ca73873ece" /># avenora-district — Private Project
 
 > **Private Project Showcase:** This repository serves as a public preview of the **Avenora District** web experience. The complete production source code is maintained in a private repository.
 
 <div align="center">
 
-  ![Uploading avenora-website-preview.png…]()
-
+<img
+    src="./avenora-website-preview.png"
+    alt="Avenora District Website Preview"
+    width="100%"
+  />
 
   # AVENORA DISTRICT
 
