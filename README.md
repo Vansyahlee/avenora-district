@@ -1,10 +1,11 @@
-<img width="960" height="540" alt="image" src="https://github.com/user-attachments/assets/5682bc3e-a519-4a3c-97f5-03ca73873ece" /># avenora-district — Private Project
-
-> **Private Project Showcase:** This repository serves as a public preview of the **Avenora District** web experience. The complete production source code is maintained in a private repository.
 
 <div align="center">
 
-
+  <img
+    src="assets/avenora-website-preview.png"
+    alt="Avenora District Website Preview"
+    width="100%"
+  />
 
   # AVENORA DISTRICT
 
@@ -14,7 +15,7 @@
 
   <img src="https://img.shields.io/badge/React-TypeScript-20242A?style=flat-square&logo=react&logoColor=61DAFB" />
   <img src="https://img.shields.io/badge/Frontend-Development-C5A46D?style=flat-square" />
-  <img src="https://img.shields.io/badge/Status-Private_Project-1E242B?style=flat-square&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/Source_Code-Private-555555?style=flat-square&logo=github&logoColor=white" />
 
 </div>
 
@@ -26,7 +27,9 @@
 
 Designed with an emphasis on refined aesthetics, contemporary architecture, elegant typography, cinematic imagery, and immersive interactions.
 
-The website presents a seamless experience across desktop, tablet, and mobile devices.
+The website presents a seamless visual experience across desktop, tablet, and mobile devices.
+
+This public repository serves as a portfolio showcase. The complete application source code is maintained separately in a private repository.
 
 ## The Experience
 
@@ -35,7 +38,7 @@ Explore six signature destinations, each with its own identity and visual charac
 | Destination | Experience |
 | :--- | :--- |
 | **VSN Resto & Bar** | Dining & Culinary |
-| **Rizzment Entertainment** | Entertainment & Attractions |
+| **RizzMent Entertainment** | Entertainment & Attractions |
 | **Synfanzhen Film** | Cinema & Film |
 | **VanssRoomtel** | Hospitality & Events |
 | **Vanzz AI Labs** | Technology & Innovation |
@@ -64,6 +67,18 @@ Explore six signature destinations, each with its own identity and visual charac
 - Elegant typography and refined layouts
 - Custom visual assets and branding
 
+## Project Availability
+
+**Private Project — Public Portfolio Showcase**
+
+Avenora District is an independently developed frontend project.
+
+This public repository is dedicated to showcasing the project's visual design, concept, technologies, and website preview.
+
+The complete React and TypeScript source code is maintained in a separate private repository and is not publicly distributed.
+
+Only the project documentation and selected preview assets are available here.
+
 ## Author
 
 **Vansyahlee**
@@ -78,8 +93,8 @@ Software Engineering · Full-Stack Development
 
   <sub>© 2026 AVENORA DISTRICT</sub>
 
-  <br/>
-
-  <i>Where Experiences Come Together.</i>
+  <p>
+    <i>Where Experiences Come Together.</i>
+  </p>
 
 </div>
