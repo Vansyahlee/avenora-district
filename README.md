@@ -1,4 +1,7 @@
-# avenora-district
+# avenora-district — Private Project
+
+> **Private Project Showcase:** This repository serves as a public preview of the **Avenora District** web experience. The complete production source code is maintained in a private repository.
+
 <div align="center">
 
   <img
@@ -20,8 +23,6 @@
 </div>
 
 ---
-
-> **Private Project Showcase:** This repository serves as a public preview of the **Avenora District** web experience. The complete production source code is maintained in a private repository.
 
 ## Overview
 
