@@ -29,7 +29,7 @@ Designed with an emphasis on refined aesthetics, contemporary architecture, eleg
 
 The website presents a seamless visual experience across desktop, tablet, and mobile devices.
 
-This public repository serves as a portfolio showcase. The complete application source code is maintained separately in a private repository.
+This public repository serves as a portfolio showcase. The application source code is maintained separately in a private repository.
 
 ## The Experience
 
@@ -69,15 +69,36 @@ Explore six signature destinations, each with its own identity and visual charac
 
 ## Project Availability
 
-**Private Project — Public Portfolio Showcase**
+**Private Source Code — Public Portfolio Showcase**
 
-Avenora District is an independently developed frontend project.
+Avenora District is an independent frontend development project.
 
-This public repository is dedicated to showcasing the project's visual design, concept, technologies, and website preview.
+This public repository is dedicated to showcasing its visual design, concept, technologies, and website preview.
 
-The complete React and TypeScript source code is maintained in a separate private repository and is not publicly distributed.
+The complete source code is maintained separately in a private repository and is not publicly distributed.
 
-Only the project documentation and selected preview assets are available here.
+Only documentation and selected visual assets are available here.
+
+## Other Private Projects
+
+In addition to Avenora District, I maintain other independent software development projects in private repositories.
+
+### Vinnearshunn
+
+**Upcoming Full-Stack Development Project**
+
+<img src="https://img.shields.io/badge/Project-Private-555555?style=flat-square&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/Status-In_Development-C5A46D?style=flat-square" />
+
+**Vinnearshunn** is an independent full-stack software development project currently maintained in a private repository.
+
+The project focuses on exploring full-stack application development, backend architecture, and modern web technologies.
+
+Its implementation details and source code are not publicly available at this stage.
+
+*Further project information may be shared in the future.*
+
+---
 
 ## Author
 
